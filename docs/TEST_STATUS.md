@@ -20,7 +20,7 @@ Gate used: public demo policy adapter (not the proprietary Proof-of-Silence engi
 The demo video and `docs/evidence/earlier_session_2026-11-09.json` come from the same local Sandbox session.
 The export was taken earlier and contains the first 20 ledger entries (chain intact, head e79732c2…).
 The video's ledger screens show the same session at a later state (up to 30 entries) after extra test proposals.
-Demo video: see README link (youtu.be/VO12f7y8Wmg).
+The video is edited from selected moments of that session; it is not one continuous recording.
 The ledger is a local SHA-256 hash chain: tamper-evident, not independently signed.
 
 ## One-take Sandbox run (9 Nov 2026)
