@@ -106,6 +106,10 @@ breaking each of four guards makes at least one test fail.
 - The real Claude API and real PayPal Sandbox paths are implemented; see `docs/TEST_STATUS.md` for which runs
   were performed on real services.
 
+## Security status
+
+This public demo gate is adversarially tested by the author and QA-tested by other AI models; no independent professional security audit yet.
+
 ## Licence
 
 Apache License 2.0 (see `LICENSE`). Proof-of-Silence™ is a trademark used by Jerzy Skiba; the proprietary

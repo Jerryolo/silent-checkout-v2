@@ -1,6 +1,6 @@
 # One controlled PayPal Sandbox test (Windows 11, Python 3.11)
 
-New folder only (e.g. C:\Users\Jerzy\silent_checkout_v2_build). Never the old project, never port 5000.
+New folder only (e.g. <project-folder>\silent_checkout_v2_build). Never the old project, never port 5000.
 
 ```powershell
 py -3.11 -m venv .venv
