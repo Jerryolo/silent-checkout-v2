@@ -110,6 +110,22 @@ breaking each of four guards makes at least one test fail.
 
 This public demo gate is adversarially tested by the author and QA-tested by other AI models; no independent professional security audit yet.
 
+## Verify the record separately from the action
+
+An agent proposal is not an approval. An approval is not proof of execution.
+
+For a governed workflow, keep the proposed action, the human's authorisation,
+the gate's decision and the executor's outcome linked but distinct.
+If the application does not put its action behind the gate, the verifier cannot prevent that action.
+
+Try the [public Proof-of-Silence verifier](https://neonai.shop/pages/verify-before-you-buy):
+run the intact, modified, missing-record and empty examples. In our recorded check,
+the intact example returned VERIFIED, the modified and missing-record examples
+returned FAILED, and the empty example returned NO_EVIDENCE.
+
+These are demonstrator records. Do not treat the results as payment receipts,
+evidence of a real-world action, or a production security claim.
+
 ## Licence
 
 Apache License 2.0 (see `LICENSE`). Proof-of-Silence™ is a trademark used by Jerzy Skiba; the proprietary
